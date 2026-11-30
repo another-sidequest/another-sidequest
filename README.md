@@ -1,16 +1,23 @@
-## Hi there 👋
-
-<!--
-**another-sidequest/another-sidequest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+             |             #####
+             |           #########
+             |%%%::=    #######%%##        another-sidequest@github -----------------------------
+              %%%%:%    ##%%%::::+         . OS: ............................. Windows 11, iOS 27
+              |  +:::     %%+::::::        . Uptime: ................................... 25 years
+              |    +:::    %%=======       . Shell: .................................. PowerShell
+              |    ++:::::::=========%     . IDE: ....................................... VS Code
+               |    %%:%%%%%%%===%====     .
+               |    %%  %%%%%%%%%====+%    . Languages.Programming.Learning: ......... JavaScript
+               |     %%%%%%%%%%%======+    . Languages.Programming.Next: ................. Python
+                |   %%%%%=%%==%%==+++%     . Languages.Computer: ...................... HTML, CSS
+                |   %%%%%++%==%%%++%%      . Languages.Real: ............................ English
+              ++|+=++++++=+++++++++%%      .
+        ==+++++==|++%%%%=%+=+++%+%%%       . Hobbies.Software: ...... AI red teaming, Claude Code
+       +++++++++%|=++%%%%%%++++%%%%        . Hobbies.Software.Learning: .... CTF security puzzles
+      =+++++++%%=|%%%%%%%%%%+++%%%         . Hobbies.Gaming: ................................ PS5
+     +++++++%%%%  |   %%%%%%%%%%%          . Hobbies.Offline: ........... soccer, skiing, skating
+   %%%%%%%%%      |    %%%%%%%%
+ %%%%%%%          |
+ %%                |
+```
+ASCII drawing of a climber rappelling down a rope, beside a list of the tools I use and what I'm learning.
